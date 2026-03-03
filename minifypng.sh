@@ -1,2 +1,2 @@
 #!/bin/bash
-zopflipng laddge.min.png laddge.min.png --iterations=100
+zopflipng laddge.min.png laddge.min.png --iterations=500
